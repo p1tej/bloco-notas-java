@@ -1,2 +1,10 @@
+# Ficheiros compilados do Java
 bin/
 *.class
+
+# Notas locais criadas durante os testes
+notas/
+
+# Configurações locais do editor / sistema
+.zed/
+.DS_Store
